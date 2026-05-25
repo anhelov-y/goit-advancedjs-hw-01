@@ -5,7 +5,7 @@
 ## 🔗 Посилання на роботу
 
 - **Вихідний код:** https://github.com/anhelov-y/goit-advancedjs-hw-01
-- **Жива сторінка:**
+- **Жива сторінка:** https://anhelov-y.github.io/goit-advancedjs-hw-01/
 
 ---
 
